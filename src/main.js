@@ -10,7 +10,7 @@ shell.className = 'widget-shell';
 
 const heading = document.createElement('h1');
 heading.className = 'widget-heading';
-heading.textContent = "Studio One";
+heading.textContent = "Studio Two";
 
 const footer = document.createElement('footer');
 footer.className = 'widget-footer';
